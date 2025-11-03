@@ -1,0 +1,5 @@
+.PeriodicTable {
+    display: grid;
+    gap: 6px;
+    padding: 12px;
+}

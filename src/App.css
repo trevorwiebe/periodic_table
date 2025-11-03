@@ -37,6 +37,9 @@
   padding: 2em;
 }
 
-.read-the-docs {
-  color: #888;
+.periodic-grid {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  /* gridTemplateColumns and gridAutoRows can be set inline from App for dynamic sizing */
 }

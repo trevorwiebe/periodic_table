@@ -1,0 +1,41 @@
+.PeriodicBlock{
+    width: 70px;
+    height: 70px;
+    color: black;
+    border: 1px solid black;
+}
+
+.PeriodicBlock .atomicNumber {
+    font-weight: bold;
+    font-size: 10px;
+    padding: 0px;
+    margin: 0px;
+}
+
+.PeriodicBlock .symbol{
+    font-weight: bold;
+    font-size: 20px;
+    padding: -7px;
+    margin: -7px;
+}
+
+.PeriodicBlock .name{
+    font-size: 9px;
+    font-weight: bold;
+    padding: 0px;
+    margin: 0px;
+}
+
+.PeriodicBlock .atomicWeight {
+    font-size: 7px;
+    font-weight: bold;
+    padding: 0px;
+    margin: 0px;
+}
+
+.PeriodicBlock .eps{
+    font-size: 7px;
+    font-weight: bold;
+    padding: 0px;
+    margin: 0px;
+}
