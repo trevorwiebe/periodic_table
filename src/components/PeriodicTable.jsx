@@ -19,7 +19,7 @@ export default function PeriodicTable(){
     setElements((prev) =>
         prev.map((el) => ({
         ...el,
-        visible: q === '' ? true : el.name.toLowerCase().includes(q),
+        visible: el.name.toLowerCase().includes(q),
         }))
     );
     };
