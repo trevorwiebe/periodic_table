@@ -8,21 +8,26 @@ import Search from "./Search"
 
 export default function PeriodicTable(){
 
-    const [elements, setElements] = useState(elementsData.elements)
+    const [elements, setElements] = useState(elementsData.elements);
+    const [shownElement, setShownElement] = useState({});
 
     // safe defaults
     const groups = 18
 
     const handleSearch = (query) => {
-    const q = String(query || '').trim().toLowerCase();
-
-    setElements((prev) =>
-        prev.map((el) => ({
-        ...el,
-        visible: el.name.toLowerCase().includes(q),
-        }))
-    );
+        const q = String(query || '').trim().toLowerCase();
+        setElements((prev) =>
+            prev.map((el) => ({
+            ...el,
+            visible: el.name.toLowerCase().includes(q),
+            }))
+        );
     };
+
+    const onClicked = (number) => {
+        const elementToShow = elements.filter((el) => el.number === number)[0]
+        setShownElement(elementToShow)
+    }
 
     return (
         <div>
@@ -44,14 +49,15 @@ export default function PeriodicTable(){
                     key={el.number || el.atomic_mass || el.symbol}
                     style={{ gridColumn: col, gridRow: row }}
                     >
-
                         <PeriodicBlock
+                            number={el.number}
                             atomicNumber={el.number || el.atomicNumber || el.atomic_number}
                             symbol={el.symbol}
                             name={el.name}
                             atomicWeight={el.atomic_mass || el.atomicWeight || el.atomic_weight}
                             electronsPerShell={el.shells || el.electronsPerShell}
                             color={backgroundColor ?? "white"}
+                            onHandleClick={onClicked}
                         />
                     </div>
                 )

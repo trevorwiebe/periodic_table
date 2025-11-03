@@ -1,15 +1,22 @@
 import "./PeriodicBlock.css"
 
 export default function PeriodicBlock({
+    number,
     atomicNumber,
     symbol,
     name,
     atomicWeight,
     electronsPerShell,
-    color
+    color,
+    onHandleClick
 }){
+
+    const click = () => {
+        onHandleClick(number)
+    }
+
     return (
-        <div style={{backgroundColor: color}}className="PeriodicBlock">
+        <div style={{backgroundColor: color}} className="PeriodicBlock" onClick={click}>
             <p className="atomicNumber">{atomicNumber}</p>
             <p className="symbol">{symbol}</p>
             <p className="name">{name}</p>
