@@ -12,7 +12,6 @@ export default function PeriodicTable(){
     const [elements, setElements] = useState(elementsData.elements);
     const [shownElement, setShownElement] = useState({});
 
-    // safe defaults
     const groups = 18
 
     const handleSearch = (query) => {
