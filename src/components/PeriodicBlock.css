@@ -3,7 +3,14 @@
     height: 70px;
     color: black;
     border: 1px solid black;
-    transition: 0.5s;
+    transition: background-color 0.5s;
+    transition: padding 0.2s;
+    transform: translate(-50%, -50%);
+}
+
+.PeriodicBlock:hover{
+    padding: 2px;
+    cursor: pointer;
 }
 
 .PeriodicBlock .atomicNumber {
