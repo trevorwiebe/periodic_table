@@ -11,9 +11,8 @@
     z-index: 1000; 
 }
 
-/* The actual dialog box container */
 .modal-content {
-    background: rgb(86, 85, 85);
+    background: #ffffff;
     padding: 20px;
     max-width: 500px;
     max-height: 80vh;
