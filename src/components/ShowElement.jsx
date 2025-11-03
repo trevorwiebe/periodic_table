@@ -4,8 +4,6 @@ export default function ShowElement({element, onClose}){
 
     if(Object.keys(element).length === 0) return null;
 
-    console.log(element)
-
     return (
         <div className="modal-overlay">
             <div className="modal-content">
