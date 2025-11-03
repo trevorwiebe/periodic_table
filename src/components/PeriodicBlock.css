@@ -3,6 +3,7 @@
     height: 70px;
     color: black;
     border: 1px solid black;
+    transition: 0.5s;
 }
 
 .PeriodicBlock .atomicNumber {
