@@ -46,7 +46,6 @@ export default function PeriodicTable(){
                 const row = el.ypos || el.period
 
                 const primaryColor = el.cpk_hex ?? "acaaaa"
-                const backgroundColor = el.visible ? `#${primaryColor}FF` : `#${primaryColor}4D`
 
                 return (
                     <div
@@ -60,7 +59,8 @@ export default function PeriodicTable(){
                             name={el.name}
                             atomicWeight={el.atomic_mass || el.atomicWeight || el.atomic_weight}
                             electronsPerShell={el.shells || el.electronsPerShell}
-                            color={backgroundColor ?? "white"}
+                            visible={el.visible}
+                            color={primaryColor}
                             onHandleClick={onClicked}
                         />
                     </div>
