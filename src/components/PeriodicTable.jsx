@@ -5,6 +5,7 @@ import elementsData from "../periodic_table.json"
 
 import PeriodicBlock from "./PeriodicBlock"
 import Search from "./Search"
+import ShowElement from "./ShowElement"
 
 export default function PeriodicTable(){
 
@@ -27,6 +28,10 @@ export default function PeriodicTable(){
     const onClicked = (number) => {
         const elementToShow = elements.filter((el) => el.number === number)[0]
         setShownElement(elementToShow)
+    }
+
+    const onClose = () => {
+        setShownElement({})
     }
 
     return (
@@ -64,6 +69,7 @@ export default function PeriodicTable(){
                 })
             }
             </div>
+            <ShowElement element={shownElement} onClose={onClose}/>
         </div>
     )
 }
