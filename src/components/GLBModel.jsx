@@ -18,7 +18,7 @@ export default function GLBModel({ url, ...props }) {
   }, [actions]);
 
   return (
-    <group ref={group} {...props} dispose={null}>
+    <group ref={group}>
       <primitive object={scene} />
     </group>
   );

@@ -8,7 +8,7 @@ import "./AtomStructure.css"
 function AtomStructure({url}){
   return (
     <div className="AtomStructure">
-        <Canvas shadows camera={{ position: [0, 0, 5], fov: 50 }}>
+        <Canvas shadows camera={{ position: [0, 2, 5], fov: 50 }}>
             <Suspense fallback={null}>
             <Stage environment="city" intensity={0.5}> 
                 {url && <GLBModel url={url}/> }
