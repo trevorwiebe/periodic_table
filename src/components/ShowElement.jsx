@@ -47,7 +47,8 @@ export default function ShowElement({element, onClose}){
                             className="element-image"
                         />
 
-                        <AtomStructure/>
+                        
+                        <AtomStructure url={element.bohr_model_3d}/>
 
                         {element.source && <p><a href={element.source} target="_blank" rel="noreferrer">Read more on Wikipedia</a></p>}
                         {element.spectral_img && <p><a href={element.spectral_img} target="_blank" rel="noreferrer">Spectral image</a></p>}
