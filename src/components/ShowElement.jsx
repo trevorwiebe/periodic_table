@@ -1,5 +1,7 @@
 import "./ShownElement.css"
 
+import AtomStructure from "./AtomStructure"
+
 export default function ShowElement({element, onClose}){
 
     if(Object.keys(element).length === 0) return null;
@@ -45,8 +47,9 @@ export default function ShowElement({element, onClose}){
                             className="element-image"
                         />
 
+                        <AtomStructure/>
+
                         {element.source && <p><a href={element.source} target="_blank" rel="noreferrer">Read more on Wikipedia</a></p>}
-                        {element.bohr_model_3d && <p><a href={element.bohr_model_3d} target="_blank" rel="noreferrer">3D model</a></p>}
                         {element.spectral_img && <p><a href={element.spectral_img} target="_blank" rel="noreferrer">Spectral image</a></p>}
                     </div>
                 </div>
