@@ -3,3 +3,9 @@
     gap: 6px;
     padding: 12px;
 }
+
+.header{
+    text-align: center;
+    font-size: 30px;
+    color: #000000;
+}

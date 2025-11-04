@@ -35,6 +35,7 @@ export default function PeriodicTable(){
 
     return (
         <div>
+            <h1 className="header">Periodic Table of the Elements</h1>
             <Search onSearch={handleSearch}/>
             <div
             className="PeriodicTable"
